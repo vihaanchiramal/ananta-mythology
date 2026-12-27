@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /recent/
+
+Sitemap: https://anantamythology.com/sitemap.xml

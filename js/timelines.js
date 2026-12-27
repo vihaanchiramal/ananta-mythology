@@ -1,0 +1,103 @@
+// Story timelines. Each moment links to the page that tells it.
+// b = index of the book (kanda or part) it belongs to.
+
+export const TIMELINES = {
+  ramayana: {
+    name: "Ramayana", slug: "ramayana", color: "#D62839", ink: "#fff",
+    blurb: "Rama's story from his birth in Ayodhya to the end of his reign, following the seven books (kandas) of Valmiki's Ramayana.",
+    books: [
+      { name: "Bala Kanda", sub: "Childhood", color: "#F2A900", ink: "#231942" },
+      { name: "Ayodhya Kanda", sub: "Ayodhya", color: "#D62839", ink: "#fff" },
+      { name: "Aranya Kanda", sub: "The forest", color: "#2A8C55", ink: "#fff" },
+      { name: "Kishkindha Kanda", sub: "The monkey kingdom", color: "#C46A00", ink: "#fff" },
+      { name: "Sundara Kanda", sub: "Hanuman's journey", color: "#1F5FBF", ink: "#fff" },
+      { name: "Yuddha Kanda", sub: "The war", color: "#8C1C13", ink: "#fff" },
+      { name: "Uttara Kanda", sub: "The last book", color: "#7E3A9C", ink: "#fff" }
+    ],
+    moments: [
+      { b: 0, t: "Rama is born", d: "King Dasharatha's sacrifice brings him four sons: Rama, Bharata, Lakshmana and Shatrughna.", s: "rama-navami" },
+      { b: 0, t: "Tataka is slain", d: "The sage Vishvamitra takes the young princes to the forest, where Rama kills the demoness Tataka.", s: "tataka" },
+      { b: 0, t: "Ahalya is freed", d: "Rama's arrival at Gautama's empty hermitage frees Ahalya from her curse.", s: "ahalya" },
+      { b: 0, t: "The bow is broken", d: "In Mithila, Rama strings and snaps Shiva's mighty bow and wins Sita.", s: "breaking-of-the-bow-of-shiva" },
+      { b: 0, t: "Parashurama is humbled", d: "The fierce warrior-sage challenges Rama on the road home, and goes away humbled.", s: "parashurama" },
+      { b: 1, t: "The exile", d: "On the eve of his crowning, Kaikeyi claims her two boons and Rama leaves for fourteen years.", s: "exile-of-rama" },
+      { b: 1, t: "Dasharatha dies", d: "The old king dies of grief, remembering a curse from his youth.", s: "dasharatha" },
+      { b: 1, t: "Bharata's sandals", d: "Bharata begs Rama to come home and, when he will not, rules with Rama's sandals on the throne.", s: "chitrakuta" },
+      { b: 2, t: "Into the Dandaka forest", d: "The exiles live among the sages and fight the rakshasas of the great forest.", s: "dandaka-forest" },
+      { b: 2, t: "Shurpanakha is wounded", d: "Ravana's sister tries to win Rama, and Lakshmana cuts off her nose and ears.", s: "shurpanakha" },
+      { b: 2, t: "The golden deer", d: "Maricha, disguised as a golden deer, lures Rama away from Sita.", s: "maricha" },
+      { b: 2, t: "Sita is carried off", d: "Ravana comes disguised as a holy man and carries Sita away to Lanka.", s: "abduction-of-sita" },
+      { b: 2, t: "Jatayu falls", d: "The old vulture fights Ravana to save Sita and dies telling Rama what happened.", s: "jatayu" },
+      { b: 2, t: "Shabari's welcome", d: "The devoted old woman Shabari welcomes Rama and points him to Sugriva.", s: "shabari" },
+      { b: 3, t: "Rama meets Hanuman", d: "At Rishyamuka hill, Hanuman meets Rama and Lakshmana and brings them to Sugriva.", s: "hanuman" },
+      { b: 3, t: "Vali is killed", d: "Rama kills Vali, and Sugriva becomes king of the monkeys.", s: "vali" },
+      { b: 3, t: "Sampati's news", d: "The old vulture Sampati, Jatayu's brother, sees Sita far away in Lanka.", s: "sampati" },
+      { b: 4, t: "The great leap", d: "Reminded of his powers by Jambavan, Hanuman leaps across the ocean to Lanka.", s: "jambavan" },
+      { b: 4, t: "Sita in the Ashoka grove", d: "Hanuman gives Sita Rama's ring, and she gives him her hair jewel for Rama.", s: "chudamani" },
+      { b: 4, t: "Lanka burns", d: "With his tail on fire, Hanuman leaps from roof to roof and sets the city ablaze.", s: "burning-of-lanka" },
+      { b: 5, t: "Vibhishana changes sides", d: "Ravana's brother begs him to return Sita, is thrown out, and joins Rama.", s: "vibhishana" },
+      { b: 5, t: "The bridge to Lanka", d: "Nala and the monkey army build a bridge across the sea in five days.", s: "rama-setu" },
+      { b: 5, t: "The serpent arrows", d: "Indrajit binds Rama and Lakshmana with snakes, until Garuda sets them free.", s: "nagapasha" },
+      { b: 5, t: "Kumbhakarna wakes", d: "Ravana's giant brother is woken from his long sleep and crushes the army, until Rama kills him.", s: "kumbhakarna" },
+      { b: 5, t: "The mountain of herbs", d: "Hanuman flies to the Himalayas and brings back a whole mountain of healing herbs.", s: "sanjeevani" },
+      { b: 5, t: "Indrajit falls", d: "Lakshmana kills Ravana's son Indrajit, the greatest warrior of Lanka.", s: "indrajit" },
+      { b: 5, t: "Ravana is slain", d: "In the last great duel, Rama kills Ravana with the weapon of Brahma.", s: "war-of-lanka" },
+      { b: 5, t: "The trial by fire", d: "Sita walks into the fire, and Agni returns her unharmed.", s: "agni-pariksha" },
+      { b: 5, t: "Home to Ayodhya", d: "Rama flies home in the Pushpaka chariot and is crowned king.", s: "pushpaka-vimana" },
+      { b: 6, t: "Sita in the hermitage", d: "Because of gossip, Rama sends Sita away; the sage Valmiki gives her shelter.", s: "valmiki" },
+      { b: 6, t: "Lava and Kusha", d: "Sita's twin sons grow up and sing the Ramayana before their father.", s: "lava" },
+      { b: 6, t: "Sita returns to the earth", d: "Asked to prove herself once more, Sita calls on the Earth, who takes her back.", s: "sita" },
+      { b: 6, t: "Rama leaves the world", d: "Rama walks into the Sarayu river and returns to his heavenly form.", s: "rama" }
+    ]
+  },
+  mahabharata: {
+    name: "Mahabharata", slug: "mahabharata", color: "#0E7C86", ink: "#fff",
+    blurb: "The story of the Kurus from Bhishma's vow to the Pandavas' last journey, grouped into eight stages of the epic's eighteen books (parvas).",
+    books: [
+      { name: "Beginnings", sub: "Adi Parva", color: "#F2A900", ink: "#231942" },
+      { name: "The assembly hall", sub: "Sabha Parva", color: "#B8336A", ink: "#fff" },
+      { name: "Exile in the forest", sub: "Vana Parva", color: "#2A8C55", ink: "#fff" },
+      { name: "The year in hiding", sub: "Virata Parva", color: "#0E7C86", ink: "#fff" },
+      { name: "Getting ready for war", sub: "Udyoga Parva", color: "#C46A00", ink: "#fff" },
+      { name: "The war", sub: "Bhishma to Sauptika Parvas", color: "#D62839", ink: "#fff" },
+      { name: "After the war", sub: "Stri to Ashvamedhika Parvas", color: "#3E5578", ink: "#fff" },
+      { name: "The end", sub: "Mausala to Svargarohana Parvas", color: "#7E3A9C", ink: "#fff" }
+    ],
+    moments: [
+      { b: 0, t: "Bhishma's vow", d: "Devavrata swears never to marry or rule, so that his father Shantanu can marry Satyavati.", s: "bhishma" },
+      { b: 0, t: "The princesses of Kashi", d: "Bhishma carries off Amba, Ambika and Ambalika, and Amba swears revenge.", s: "amba" },
+      { b: 0, t: "Vyasa's sons", d: "The sage Vyasa fathers Dhritarashtra, Pandu and Vidura.", s: "vyasa" },
+      { b: 0, t: "Karna is born", d: "Kunti calls on the sun god and, afraid, sets her baby afloat on a river.", s: "karna" },
+      { b: 0, t: "The Pandavas are born", d: "Kunti and Madri call on the gods and have five sons.", s: "pandavas" },
+      { b: 0, t: "Ekalavya's thumb", d: "Drona asks the gifted tribal archer for his right thumb as his fee.", s: "ekalavya" },
+      { b: 0, t: "The house of lac", d: "Duryodhana tries to burn the Pandavas alive, but they escape through a tunnel.", s: "house-of-lac" },
+      { b: 0, t: "Draupadi's swayamvara", d: "Arjuna, disguised as a brahmin, wins Draupadi in the archery contest.", s: "swayamvara-of-draupadi" },
+      { b: 0, t: "Khandava burns", d: "Krishna and Arjuna help Agni burn the forest; Arjuna gets the bow Gandiva.", s: "burning-of-the-khandava-forest" },
+      { b: 1, t: "The Rajasuya", d: "Yudhishthira is crowned emperor, and Duryodhana goes home burning with envy.", s: "rajasuya-of-yudhishthira" },
+      { b: 1, t: "The game of dice", d: "Yudhishthira gambles away everything, and Draupadi is dragged into the hall.", s: "game-of-dice" },
+      { b: 2, t: "A pot that never empties", d: "The sun god gives Yudhishthira a vessel to feed everyone in the forest.", s: "akshaya-patra" },
+      { b: 2, t: "Arjuna fights Shiva", d: "Arjuna battles a mysterious hunter, who turns out to be Shiva, and wins the Pashupata weapon.", s: "pashupatastra" },
+      { b: 2, t: "Karna gives away his armour", d: "Indra, disguised as a brahmin, begs Karna for the armour he was born with.", s: "kavacha-and-kundala" },
+      { b: 2, t: "The yaksha's questions", d: "Yudhishthira answers a spirit's riddles at a lake to bring his brothers back to life.", s: "yaksha-prashna" },
+      { b: 3, t: "Hiding at Virata's court", d: "The Pandavas and Draupadi spend the thirteenth year in disguise at King Virata's court.", s: "virata" },
+      { b: 3, t: "Kichaka is killed", d: "Bhima kills the general Kichaka for tormenting Draupadi.", s: "kichaka" },
+      { b: 4, t: "The peace mission", d: "Krishna goes to Hastinapura to ask for peace; Duryodhana refuses to give up even a needle's point of land.", s: "krishna" },
+      { b: 5, t: "The Bhagavad Gita", d: "On the battlefield, Krishna teaches the troubled Arjuna about duty and the self.", s: "bhagavad-gita" },
+      { b: 5, t: "Bhishma's bed of arrows", d: "Arjuna, sheltered behind Shikhandi, brings Bhishma down on the tenth day.", s: "shikhandi" },
+      { b: 5, t: "Abhimanyu in the chakravyuha", d: "Arjuna's young son breaks into the wheel formation and is killed inside it.", s: "abhimanyu" },
+      { b: 5, t: "Jayadratha's last sunset", d: "Arjuna swears to kill Jayadratha before sunset, and keeps his vow.", s: "jayadratha" },
+      { b: 5, t: "Ghatotkacha's night", d: "Karna uses Indra's spear to kill Bhima's rakshasa son in a night battle.", s: "vasavi-shakti" },
+      { b: 5, t: "Drona falls", d: "Told that Ashwatthama is dead, Drona lays down his weapons and is killed.", s: "drona" },
+      { b: 5, t: "The Narayanastra", d: "Ashwatthama looses Vishnu's weapon, which is stopped only by surrender.", s: "narayanastra" },
+      { b: 5, t: "Karna's chariot wheel", d: "Karna's wheel sinks into the earth, and Arjuna kills him.", s: "arjuna" },
+      { b: 5, t: "Duryodhana's thigh", d: "Bhima breaks Duryodhana's thigh with his mace in their final duel.", s: "duryodhana" },
+      { b: 5, t: "The night raid", d: "Ashwatthama attacks the sleeping Pandava camp and kills Draupadi's sons.", s: "ashwatthama" },
+      { b: 6, t: "Gandhari's curse", d: "The grieving mother of the Kauravas curses Krishna's clan to destroy itself.", s: "gandhari" },
+      { b: 6, t: "Yudhishthira is crowned", d: "Yudhishthira becomes king and learns about duty from the dying Bhishma.", s: "yudhishthira" },
+      { b: 6, t: "Parikshit is saved", d: "Krishna brings Arjuna's grandson back to life after he is born dead.", s: "parikshit" },
+      { b: 7, t: "The Yadavas destroy themselves", d: "A curse and an iron club bring an end to Krishna's people, and Krishna leaves the world.", s: "destruction-of-the-yadavas" },
+      { b: 7, t: "The last journey", d: "The Pandavas walk to the Himalayas, and Yudhishthira refuses to enter heaven without his dog.", s: "final-journey-of-the-pandavas" }
+    ]
+  }
+};
+export const TIMELINE_ORDER = ["ramayana", "mahabharata"];
